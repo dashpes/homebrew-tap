@@ -19,6 +19,8 @@ cask "inkwell" do
 
   # The app is not signed with a Developer ID, so macOS refuses a copy that
   # has the quarantine flag. Remove this block when the app is notarized.
+  # Homebrew shows a warning for `postflight`: the block is deprecated, and
+  # its replacement, `postflight_steps`, has no step that removes the flag.
   postflight do
     system_command "/usr/bin/xattr",
                    args: ["-dr", "com.apple.quarantine", "#{appdir}/Inkwell.app"]
