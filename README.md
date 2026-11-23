@@ -14,13 +14,13 @@ brew tap dashpes/tap git@github.com:dashpes/homebrew-tap.git
 
 | Cask | App |
 | --- | --- |
-| `inkwell` | A Markdown viewer and editor for reports |
+| `printroom` | A Markdown viewer and editor for reports |
 
-The source repository of Inkwell is private. Homebrew needs a GitHub token to get the release file.
+The source repository of Printroom is private. Homebrew needs a GitHub token to get the release file.
 
-1. Make a GitHub token that can read the `dashpes/inkwell` repository. With the GitHub CLI, `gh auth token` shows a token.
+1. Make a GitHub token that can read the `dashpes/printroom` repository. With the GitHub CLI, `gh auth token` shows a token.
 2. Set the token in the shell: `export HOMEBREW_GITHUB_API_TOKEN=<token>`.
-3. Run `brew install --cask inkwell`.
+3. Run `brew install --cask printroom`.
 
 ## Release a new version of a cask
 
