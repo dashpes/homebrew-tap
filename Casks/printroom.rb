@@ -1,12 +1,12 @@
 cask "printroom" do
-  version "0.1.2"
-  sha256 "2fd179d17f59b1e4815c2d070e4d9258bff6be098c01c1c55d23ee79fc88d1f5"
+  version "0.1.3"
+  sha256 "77476e372459e6afb8d10f3c659c3619dd53faf65aa42f4c63b615777514c8fc"
 
   # The source repository is private, so the download uses the GitHub API
   # with a token. The number is the id of the release asset. When the
   # repository is public, use the release URL and remove the headers:
   #   https://github.com/dashpes/printroom/releases/download/v#{version}/Printroom-#{version}-universal.zip
-  url "https://api.github.com/repos/dashpes/printroom/releases/assets/784989232",
+  url "https://api.github.com/repos/dashpes/printroom/releases/assets/785922857",
       header: [
         "Accept: application/octet-stream",
         "Authorization: Bearer #{ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", "")}",
